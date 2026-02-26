@@ -14,7 +14,7 @@
   "license": "MIT",
   "description": "MCP server for interacting with GitHub Projects via GraphQL API",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.15.1",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "@octokit/graphql": "^9.0.1",
     "@types/node": "^24.0.14",
     "tsx": "^4.20.3",
